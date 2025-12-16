@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="css/bootstrap-5.3.8-dist/css/bootstrap.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://kit.fontawesome.com/5bf8471aaf.js" crossorigin="anonymous"></script>
+    <script src="css/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+
+  <body>
+    <!--NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <img src="Imagenes/LOGO.png" alt="Logo" class="img-fluid navbar-imagen">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div style="margin-top: 80px"></div>
+
+    <!--YO-->
+    <section id="home" class="text-center p-5 home">
+      <div class="container">
+        <img src="Imagenes/ImagenPerfil.png" class="rounded-circle mb-3" alt="foto"/>
+        <h1 class="fw-bold tituloTipo2">Diego Sampedro García</h1>
+        <p class="lead">Desarrollador Web</p>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="about" class="p-5 about">
+      <div class="container">
+        <h2 class="text-center mb-4 tituloTipo2">Sobre mí</h2>
+
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img src="Imagenes/desarrollador-web-2.jpg" class="img-fluid rounded" alt="about"/>
+          </div>
+
+          <div class="col-md-6">
+            <h3 class="tituloTipo2">Hola, soy un desarrollador web</h3>
+            <p>
+              Tengo experiencia en HTML, CSS, JavaScript y Bootstrap. Me encanta
+              crear sitios web modernos, funcionales y responsivos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="portfolio" class="p-5 portfolio">
+      <div class="container">
+        <h2 class="text-center mb-4 tituloTipo1">Proyectos</h2>
+
+        <div class="row g-4" data-aos="fade-up">
+          <div class="col-md-4">
+            <div class="card">
+              <img src="Imagenes/free-tree-icon-1578-thumb.png" class="card-img-top"/>
+              <div class="card-body">
+                <h5 class="card-title">Forest enigma</h5>
+                <p class="card-text">
+                  Mod para minecraft desarrollado en java.
+                </p>
+                <a href="https://github.com/Adrirc06/ForestEnigma_1.20" class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card">
+              <img src="Imagenes/White-Warhammerlogo.png" class="card-img-top"/>
+              <div class="card-body">
+                <h5 class="card-title">Warhammer world</h5>
+                <p class="card-text">
+                  Pagina web desarrollada para Games Workshop.
+                </p>
+                <a href="https://warhammerworld.warhammer-community.com/whats-on/events/" class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card">
+              <img src="Imagenes/CD.png" class="card-img-top" />
+              <div class="card-body">
+                <h5 class="card-title">CD Projeckt Red</h5>
+                <p class="card-text">
+                  Pagina web desarrollada para CD Projeckt Red.</p>
+                <a href="https://www.cdprojektred.com/en"class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="services" class="p-5 services">
+      <div class="container">
+        <h2 class="text-center mb-5 tituloTipo2">Servicios</h2>
+        <div  id="servicesCarousel" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-regular fa-file-code fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Desarrollo Web</h4>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-regular fa-hard-drive fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Gestión de Servidores</h4>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-regular fa-object-group fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Diseño Web</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-solid fa-computer fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Programación en Java</h4>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-solid fa-database fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Gestión de Bases de Datos</h4>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="mt-3"></div>
+                  <i class="fa-solid fa-file-shield fa-2xl"></i>
+                  <div class="mt-3"></div>
+                  <h4 class="tituloTipo2">Experto en Ciberseguridad</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--CONTACTO -->
+    <section id="contact" class="p-5 contact needs-validation" novalidate>
+      <div class="container">
+        <h2 class="text-center mb-4 tituloTipo1">Contacta conmigo</h2>
+
+        <form class="w-75 mx-auto" action="index.html">
+          <div class="mb-3">
+            <label class="form-label tituloTipo3"><h4 class="tituloTipo1">Nombre:</h4></label>
+            <input type="text" class="form-control" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label tituloTipo3"><h4 class="tituloTipo1">Correo:</h4></label>
+            <input type="email" class="form-control" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label tituloTipo3"><h4 class="tituloTipo1">Proposito de contacto:</h4></label>
+            <textarea class="form-control" rows="5"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class=" text-center p-3">
+      © 2025 Sampe
+      <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://x.com/?lang=es"><i class="fa-brands fa-x-twitter"></i></a>
+    </footer>
+    
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+/*COLOR*/
+:root {
+    --negro: #0b0b0f;
+    --morado: #7b2cbf;
+    --morado-claro: #9d4edd;
+    --blanco: #ffffff;
+    --gris: #464646;
+}
+
+/*GENERALES*/
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+h1, h2, h3, h4 {
+    color: var(--negro);
+}
+
+.tituloTipo1{
+    color: var(--negro);
+}
+
+.tituloTipo2{
+    color: var(--blanco);
+}
+
+.tituloTipo3{
+    color: var(--morado);
+}
+
+.btn-primary {
+    background-color: var(--morado);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--morado-claro);
+}
+
+/*NAVBAR*/
+.navbar {
+    background-color: var(--negro) !important;
+    border-bottom: 2px solid var(--morado);
+}
+
+.navbar-imagen{
+    height: 50px;
+}
+
+.nav-link {
+    color: var(--blanco) !important;
+    font-weight: 500;
+    margin-left: 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--morado-claro) !important;
+}
+
+/*SECCIÓN HOME*/
+.home {
+    background: linear-gradient(135deg, var(--negro), #1a012e);
+}
+
+.home img {
+    width: 180px;
+    border: 2px solid var(--morado);
+}
+
+.home p {
+    color: var(--morado-claro);
+}
+
+/*SOBRE MÍ*/
+.about {
+    background-color: var(--negro);
+    border-top: 2px solid var(--morado);
+}
+
+.about img {
+    border: 3px solid var(--morado);
+}
+
+/*PROYECTOS*/
+.portfolio {
+    background-color: var(--blanco);
+}
+
+.card {
+    background-color: var(--negro);
+    border: 4px solid var(--morado);
+    color: var(--blanco);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px var(--morado);
+}
+
+.card-title {
+    color: var(--morado-claro);
+}
+
+.card img {
+    padding: 20px;
+    max-height: 180px;
+    object-fit: contain;
+}
+
+/*SERVICIOS*/
+.services {
+    background-color: var(--negro);
+}
+
+.services i {
+    color: var(--morado);
+}
+
+.services h4 {
+    margin-top: 10px;
+}
+
+/*CONTACTO*/
+.contact {
+    background-color: var(--blanco);
+}
+
+.form-control {
+    background-color: var(--negro);
+    border: 3px solid var(--morado);
+    color: var(--white);
+}
+
+.form-control:focus {
+    background-color: var(--negro);
+    border-color: var(--morado-claro);
+    box-shadow: 0 0 10px var(--morado);
+    color: var(--white);
+}
+
+/*FOOTER*/
+footer {
+    background-color: var(--gris);
+    border-top: 4px solid var(--morado);
+    color: var(--blanco);
+}
+
+footer a {
+    color: var(--morado-claro);
+    margin-left: 10px;
+    font-size: 1.2rem;
+}
+
+footer a:hover {
+    color: var(--blanco);
+}
